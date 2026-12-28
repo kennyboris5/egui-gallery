@@ -1,0 +1,16 @@
+[package]
+name = "egui-gallery"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[dependencies]
+egui = "0.38.1"
+eframe = "0.38.1"
+egui_extras = "0.38.1"
+egui_plot = "0.39.0"
+
+[profile.dev]
+opt-level = 1
